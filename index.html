@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soumya | Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@1,400;1,700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body class="dark-theme">
+    <canvas id="particle-canvas"></canvas>
+
+    <header>
+        <nav class="glass-nav">
+            <a href="#home" class="logo">
+                <img src="assets/images/logo.png" alt="Soumya Logo" class="nav-logo-img">
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li class="mobile-only"><a href="assets/resume/resume.pdf" download>Resume</a></li>
+            </ul>
+            <div class="nav-btns">
+                <a href="assets/resume/resume.pdf" class="btn btn-primary" download>Resume</a>
+                <div class="mobile-menu-icon" id="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h3 class="hero-subtitle">Hello, I'm Soumya Ranjan Nayak</h3>
+                        <h2 class="hero-title">Developing <span class="cursive-word">solutions</span> beyond the
+                            ordinary.</h2>
+                        <h3 class="hero-typing"><span id="typed-text"></span><span class="cursor">|</span></h3>
+
+                        <div class="hero-image">
+                            <div class="image-wrapper glass-card">
+                                <img src="assets/images/soumya.jpeg" alt="Soumya">
+                            </div>
+                        </div>
+
+                        <p class="hero-desc">Computer Science Student & AI Developer focused on building sustainable
+                            tech and solving
+                            real-world problems.</p>
+                        <div class="hero-socials">
+                            <a href="mailto:nayaksoumyaranjan514@gmail.com" class="social-icon" aria-label="Email"><i
+                                    class="fas fa-envelope"></i></a>
+                            <a href="https://www.linkedin.com/in/soumya-ranjan-nayak-865316298/" target="_blank"
+                                class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="https://github.com/Soumya2910-srn/" target="_blank" class="social-icon"
+                                aria-label="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="https://instagram.com/_.soumya.2910._" target="_blank" class="social-icon"
+                                aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section about-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-underline"></div>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>I am a passionate <strong>Computer Science student</strong> and <strong>AI
+                                enthusiast</strong> focused on building intelligent, data-driven systems that address
+                            real-world challenges. My approach to technology combines analytical thinking, clean code
+                            practices, and a commitment to sustainable innovation.</p>
+                        <p>Backed by a strong foundation in <strong>Data Structures and Algorithms</strong>, and
+                            hands-on experience with <strong>Python, Java, and C</strong>, I thrive on solving complex
+                            problems and improving system efficiency. Currently, I am exploring the integration of
+                            <strong>Machine Learning</strong> with modern web technologies to design intelligent,
+                            scalable, and user-focused digital solutions.
+                        </p>
+                        <p>I believe in continuous growth through practical experience and collaborative learning. By
+                            working on real-world projects and exploring emerging technologies, I strive to refine my
+                            problem-solving abilities and technical depth. My vision is to contribute to cutting-edge AI
+                            innovations that create meaningful value while maintaining ethical and sustainable
+                            practices.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Technical Skills</h2>
+                    <div class="section-underline"></div>
+                </div>
+                <div class="bento-grid">
+                    <div class="bento-card large">
+                        <span class="text-kicker"><i class="fas fa-code"></i> Languages</span>
+                        <h3>Core Programming</h3>
+                        <p>Foundation for building complex algorithms and efficient systems.</p>
+                        <div class="skill-list">
+                            <span class="skill-tag">C / C++</span>
+                            <span class="skill-tag">Java</span>
+                            <span class="skill-tag">Python</span>
+                        </div>
+                    </div>
+
+                    <div class="bento-card">
+                        <span class="text-kicker"><i class="fas fa-laptop-code"></i> Development</span>
+                        <h3>Web & Backend</h3>
+                        <div class="skill-list">
+                            <span class="skill-tag">HTML</span>
+                            <span class="skill-tag">CSS</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">Flask</span>
+                        </div>
+                    </div>
+
+                    <div class="bento-card">
+                        <span class="text-kicker"><i class="fas fa-brain"></i> Intelligence</span>
+                        <h3>AI & Machine Learning</h3>
+                        <div class="skill-list">
+                            <span class="skill-tag">Machine Learning</span>
+                            <span class="skill-tag">Data Analysis</span>
+                            <span class="skill-tag">AI Event Scouting</span>
+                        </div>
+                    </div>
+
+                    <div class="bento-card">
+                        <span class="text-kicker"><i class="fas fa-microchip"></i> Problem Solving</span>
+                        <h3>Data Structures</h3>
+                        <div class="skill-list">
+                            <span class="skill-tag">Algorithms</span>
+                            <span class="skill-tag">Complexity Analysis</span>
+                            <span class="skill-tag">Optimization</span>
+                        </div>
+                    </div>
+
+                    <div class="bento-card">
+                        <span class="text-kicker"><i class="fas fa-tools"></i> Ecosystem</span>
+                        <h3>Tools & Workflow</h3>
+                        <div class="skill-list">
+                            <span class="skill-tag">Git / GitHub</span>
+                            <span class="skill-tag">Terminal</span>
+                            <span class="skill-tag">VS Code</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Projects</h2>
+                    <div class="section-underline"></div>
+                </div>
+                <div class="projects-grid">
+                    <div class="project-card glass-card">
+                        <div class="project-img">
+                            <img src="assets/images/wearly.png" alt="Fashion E-commerce - Wearly">
+                        </div>
+                        <div class="project-info">
+                            <h3>Fashion E-commerce</h3>
+                            <p>Premium responsive shopping experience with advanced ML technologies.</p>
+                            <div class="project-tags">
+                                <span>HTML</span><span>CSS</span><span>JS</span><span>ML</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Soumya2910-srn/cloth-shopping-web"><i
+                                        class="fab fa-github"></i></a>
+                                <span class="project-badge">2025</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card glass-card">
+                        <div class="project-img">
+                            <img src="assets/images/eventer.png" alt="AI Event Dashboard - Eventer">
+                        </div>
+                        <div class="project-info">
+                            <h3>AI Event Dashboard</h3>
+                            <p>Real-time dashboard using HTML, CSS, JS, and Flask for intelligent event scouting.</p>
+                            <div class="project-tags">
+                                <span>HTML</span><span>CSS</span><span>JS</span><span>Flask</span><span>ML</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Soumya2910-srn/event-planner"><i
+                                        class="fab fa-github"></i></a>
+                                <span class="project-badge">2025</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card glass-card">
+                        <div class="project-img">
+                            <img src="assets/images/telemedicine.png" alt="Healthcare Dashboard - Telemedicine">
+                        </div>
+                        <div class="project-info">
+                            <h3>Healthcare Dashboard</h3>
+                            <p>Accessing telemedicine facilities in rural areas with advanced ML techologies.</p>
+                            <div class="project-tags">
+                                <span>HTML</span><span>CSS</span><span>JS</span><span>Flask</span><span>ML</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Soumya2910-srn/telemedicine"><i
+                                        class="fab fa-github"></i></a>
+                                <span class="project-badge">2025</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card glass-card">
+                        <div class="project-img">
+                            <img src="assets/images/lca.png" alt="LCA Tool for Mining Industries">
+                        </div>
+                        <div class="project-info">
+                            <h3>Life Cycle Assessment Tool</h3>
+                            <p>Predicting CO2 and circularity score for mining industries with refering history and
+                                providing PDF facilities.</p>
+                            <div class="project-tags">
+                                <span>HTML</span><span>CSS</span><span>JS</span><span>Flask</span><span>ML</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Soumya2910-srn/lca"><i class="fab fa-github"></i></a>
+                                <span class="project-badge ongoing">Ongoing</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="terminal" class="section terminal-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Futuristic Terminal</h2>
+                    <div class="section-underline"></div>
+                </div>
+                <div class="terminal-window glass-card">
+                    <div class="terminal-header">
+                        <div class="terminal-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <div class="terminal-title">soumya@portfolio: ~</div>
+                    </div>
+                    <div class="terminal-body" id="terminal-output">
+                        <div class="terminal-line">Welcome to Soumya's Interactive Terminal.</div>
+                        <div class="terminal-line">Type 'help' to see available commands.</div>
+                    </div>
+                    <div class="terminal-input-line">
+                        <span class="terminal-prompt">soumya@portfolio:~$</span>
+                        <input type="text" id="terminal-input">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact-section">
+            <!-- Existing contact section -->
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="section-underline"></div>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-info glass-card">
+                        <h3>Contact Information</h3>
+                        <p>Feel free to reach out for collaborations or just a friendly hello!</p>
+                        <div class="contact-links">
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <a href="mailto:nayaksoumyaranjan514@gmail.com">nayaksoumyaranjan514@gmail.com</a>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fab fa-linkedin"></i>
+                                <a href="https://www.linkedin.com/in/soumya-ranjan-nayak-865316298/">LinkedIn</a>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fab fa-github"></i>
+                                <a href="https://github.com/Soumya2910-srn/">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    <form action="https://api.web3forms.com/submit" method="POST" class="contact-form glass-card">
+                        <input type="hidden" name="access_key" value="1470db6c-2428-42ba-a770-655b6d2c3c58">
+
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+
+                        <!-- Optional: Honeypot for spam prevention -->
+                        <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-socials">
+                <a href="mailto:nayaksoumyaranjan514@gmail.com"><i class="fas fa-envelope"></i></a>
+                <a href="https://github.com/Soumya2910-srn/"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/soumya-ranjan-nayak-865316298/"><i class="fab fa-linkedin"></i></a>
+                <a href="https://www.instagram.com/soumya_ranjan_nayak/"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p>&copy; 2026 Soumya Ranjan Nayak. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div id="chatbot-wrapper">
+        <div id="chatbot-button" class="glass-card">
+            <i class="fas fa-robot"></i>
+        </div>
+        <div id="chatbot-window" class="glass-card chatbot-hidden">
+            <div class="chatbot-header">
+                <h3>AI Assistant</h3>
+                <span id="close-chatbot">&times;</span>
+            </div>
+            <div id="chatbot-messages">
+                <div class="bot-msg">Hi! I'm Soumya's AI assistant. Ask me anything about his skills, projects, or
+                    career goals!</div>
+            </div>
+            <div class="chatbot-input">
+                <input type="text" id="chat-input" placeholder="Type a message...">
+                <button id="send-chat"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/terminal.js"></script>
+    <script src="js/chatbot.js"></script>
+</body>
+
+</html>
